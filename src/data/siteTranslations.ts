@@ -164,12 +164,12 @@ export const siteTranslations: Record<SupportedLang, SiteTranslation> = {
 			highlightsHeading: 'Key Career Highlights',
 			highlights: [
 				{
-					title: 'Avaya (2024 – 2025):',
+					title: 'Avaya (2024 - 2025):',
 					content:
 						'As Software Engineer III, I engineered reusable contact center UI widgets deployed across 10+ global enterprise clients, serving 30,000+ daily active agents. I integrated Google Dialogflow for conversational AI, context-aware reply suggestions, and real-time sentiment scoring. Additionally, I authored an internal CLI scaffolding tool published to a private Sonatype Nexus registry, cutting widget setup time by ~70%, and co-managed zero-downtime blue/green Kubernetes releases on AWS.',
 				},
 				{
-					title: 'Sowingo (2016 – 2023):',
+					title: 'Sowingo (2016 - 2023):',
 					content:
 						'Over 7+ years, I evolved from Frontend Developer to Senior Developer and Team Lead. I architected the phased, zero-downtime migration of a 50-screen enterprise healthcare web app from AngularJS to React 17/TypeScript via Web Components. I mentored junior software engineers, implemented electronic patient health records strictly adhering to the HL7 FHIR standard with HIPAA compliance, built low-latency real-time clinical messaging, and helped scale the platform to support over 8,000 dental clinics across North America.',
 				},
@@ -180,14 +180,14 @@ export const siteTranslations: Record<SupportedLang, SiteTranslation> = {
 				},
 			],
 			learningHeading: 'Applied AI & Lifelong Learning',
-			learningText: `Technology evolves rapidly, and I am committed to continuous growth. I am currently pursuing a <strong>Graduate Certificate in Software Engineering with Applied AI</strong> at UNIPDS (2026–2027), focusing on enterprise distributed architectures, Retrieval-Augmented Generation (RAG), conversational agent assist, and local LLM orchestration (Ollama, LM Studio). I hold a Technologist Degree in <strong>Systems Analysis and Development</strong> from FATEC Santos (2010–2014).`,
+			learningText: `Technology evolves rapidly, and I am committed to continuous growth. I am currently pursuing a <strong>Graduate Certificate in Software Engineering with Applied AI</strong> at UNIPDS (2026-2027), focusing on enterprise distributed architectures, Retrieval-Augmented Generation (RAG), conversational agent assist, and local LLM orchestration (Ollama, LM Studio). I hold a Technologist Degree in <strong>Systems Analysis and Development</strong> from FATEC Santos (2010-2014).`,
 			languagesHeading: 'Languages & Global Collaboration',
 			languagesIntro: 'Working in cross-border and distributed engineering teams is second nature to me:',
 			languagesList: [
-				{ name: 'English', level: 'C2 – Fluent (IELTS Certified)' },
+				{ name: 'English', level: 'C2 - Fluent (IELTS Certified)' },
 				{ name: 'Portuguese', level: 'Native' },
-				{ name: 'Italian', level: 'B1 – Intermediate' },
-				{ name: 'Spanish', level: 'A2 – Elementary' },
+				{ name: 'Italian', level: 'B1 - Intermediate' },
+				{ name: 'Spanish', level: 'A2 - Elementary' },
 			],
 			contactHeading: 'Get in Touch',
 			contactIntro: "Whether you'd like to collaborate, discuss technical architecture, or learn more about my background:",
@@ -281,12 +281,12 @@ export const siteTranslations: Record<SupportedLang, SiteTranslation> = {
 			highlightsHeading: 'Principais Destaques da Carreira',
 			highlights: [
 				{
-					title: 'Avaya (2024 – 2025):',
+					title: 'Avaya (2024 - 2025):',
 					content:
 						'Como Engenheiro de Software III, desenvolvi widgets de interface reutilizáveis para contact center implantados em mais de 10 clientes corporativos globais, atendendo a mais de 30.000 agentes ativos diariamente. Integrei IA conversacional com Google Dialogflow, sugestões contextuais de resposta e pontuação de sentimento em tempo real. Além disso, criei uma ferramenta CLI interna de scaffolding publicada em registro privado Sonatype Nexus, reduzindo o tempo de criação de widgets em ~70%, e coliderei implantações blue/green sem downtime em Kubernetes na AWS.',
 				},
 				{
-					title: 'Sowingo (2016 – 2023):',
+					title: 'Sowingo (2016 - 2023):',
 					content:
 						'Ao longo de mais de 7 anos, evoluí de Desenvolvedor Frontend a Desenvolvedor Sênior e Líder de Equipe. Arquitetei e executei a migração gradual, com zero downtime, de uma aplicação corporativa na área de saúde com mais de 50 telas de AngularJS para React 17/TypeScript utilizando Web Components. Liderei e mentorei engenheiros de software, implementei prontuários eletrônicos de saúde em estrita conformidade com o padrão HL7 FHIR e HIPAA, desenvolvi mensageria clínica de baixa latência em tempo real e auxiliei na escala da plataforma para mais de 8.000 clínicas odontológicas na América do Norte.',
 				},
@@ -297,14 +297,14 @@ export const siteTranslations: Record<SupportedLang, SiteTranslation> = {
 				},
 			],
 			learningHeading: 'IA Aplicada e Aprendizado Contínuo',
-			learningText: `A tecnologia evolui rapidamente e tenho compromisso constante com o aprendizado contínuo. Atualmente curso Pós-Graduação em <strong>Engenharia de Software com IA Aplicada</strong> na UNIPDS (2026–2027), com foco em arquiteturas distribuídas corporativas, Retrieval-Augmented Generation (RAG), assistência conversacional para agentes e orquestração de LLMs locais (Ollama, LM Studio). Sou graduado como Tecnólogo em <strong>Análise e Desenvolvimento de Sistemas</strong> pela FATEC Santos (2010–2014).`,
+			learningText: `A tecnologia evolui rapidamente e tenho compromisso constante com o aprendizado contínuo. Atualmente curso Pós-Graduação em <strong>Engenharia de Software com IA Aplicada</strong> na UNIPDS (2026-2027), com foco em arquiteturas distribuídas corporativas, Retrieval-Augmented Generation (RAG), assistência conversacional para agentes e orquestração de LLMs locais (Ollama, LM Studio). Sou graduado como Tecnólogo em <strong>Análise e Desenvolvimento de Sistemas</strong> pela FATEC Santos (2010-2014).`,
 			languagesHeading: 'Idiomas e Colaboração Global',
 			languagesIntro: 'Atuar em equipes de engenharia distribuídas e internacionais é natural no meu dia a dia:',
 			languagesList: [
-				{ name: 'Inglês', level: 'C2 – Fluente (Certificado IELTS)' },
+				{ name: 'Inglês', level: 'C2 - Fluente (Certificado IELTS)' },
 				{ name: 'Português', level: 'Nativo' },
-				{ name: 'Italiano', level: 'B1 – Intermediário' },
-				{ name: 'Espanhol', level: 'A2 – Elementar' },
+				{ name: 'Italiano', level: 'B1 - Intermediário' },
+				{ name: 'Espanhol', level: 'A2 - Elementar' },
 			],
 			contactHeading: 'Entre em Contato',
 			contactIntro: 'Seja para colaborar, discutir arquitetura de sistemas ou saber mais sobre meu trabalho:',
